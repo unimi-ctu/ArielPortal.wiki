@@ -24,5 +24,5 @@ ma chi dice all'elenco come configurarsi? la web api metterà un codice nell'hea
 - (2) siti w4
 - (3) siti correlati
 - (4) siti proprietari 
-- (4) siti preferiti
+- (5) siti preferiti
 
