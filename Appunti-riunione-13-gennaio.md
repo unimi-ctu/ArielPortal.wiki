@@ -22,11 +22,11 @@
 - customizzazione pagina preferiti e definizione colori / repercussioni sulle attività
 - ricerca avanzata, opzioni di filtraggio
 
-#fase 4 - docente
+##fase 4 - docente
 
 - siti owner
 
-#conclusioni
+##conclusioni
 
 - cosa rimane da fare per questa prima fase
 - quali sono le prossime fasi
