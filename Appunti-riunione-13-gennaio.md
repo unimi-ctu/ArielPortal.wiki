@@ -3,8 +3,12 @@
 - collocamento di quesa fase di attività sul portale
 - prospettive unimi e divsi
 - esposizioni primitive REST verso la divsi e ipotesi doppia autenticazione cookie d'ateneo
+- schema (bozza)
 
 ##fase 1 - accessibilità e responsive
+
+- utilizzo pc/tablet/smartphone
+- contattare cristian?
 
 ##fase 2 - offerta non autenticata
 
